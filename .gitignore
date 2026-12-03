@@ -17,3 +17,20 @@ __pycache__/
 # mac OS
 .DS_Store
 text_embeddings/outputs/
+
+# Milestone 3 bulk outputs (regenerable; see scripts/run_m3.sh). Tracked instead: metrics/,
+# figures/, sweep/, final_config.json, lora/<run>/{config.json,*_log.csv,final/}
+results/m3/images/
+results/m3/features/
+results/m3/lora/latent_cache.pt
+results/m3/lora/*/checkpoints/
+results/m3/lora/*/samples/
+results/m3/lora/smoke/
+results/m3/logs/
+# pilot image folders (connor/part2-lora), used as recomputation evidence only
+results/eval/stock/
+results/eval/lora/
+results/eval/real/
+results/lora/latent_cache*.pt
+results/overnight.log
+results/part2/sweep_resume.log

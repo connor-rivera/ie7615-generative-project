@@ -1,0 +1,1335 @@
+{
+ "note": "Three disjoint sets, saved by image_id with their seeds (seed = image_id, the same convention as\nthe 1,000-image evaluation, so an image generated for a set at the final settings is the same\nimage the evaluation produces for that image_id):",
+ "split_sha256": "7274312b1b2c1629bbe85d2b1f12f010a7f4bc8219e789f939c4bb373618d714",
+ "prompts_sha256": "ce75951451c711743e984e92b9de161ae837107d197c256317c17d5c644e896a",
+ "set_seed": 7615,
+ "seed_rule": "seed = image_id",
+ "hard": [
+  {
+   "image_id": 389316,
+   "seed": 389316,
+   "prompt": "Two young elephants stand next to a wooden fence.",
+   "type": "count"
+  },
+  {
+   "image_id": 41888,
+   "seed": 41888,
+   "prompt": "Three wild turkeys on top of the dried pasture.",
+   "type": "count"
+  },
+  {
+   "image_id": 396338,
+   "seed": 396338,
+   "prompt": "Three men are walking near passing trucks and cars.",
+   "type": "count"
+  },
+  {
+   "image_id": 193162,
+   "seed": 193162,
+   "prompt": "A black and white cow walking across a lush green field.",
+   "type": "colour"
+  },
+  {
+   "image_id": 309964,
+   "seed": 309964,
+   "prompt": "A pair of friends sit beneath a massive blue umbrella.",
+   "type": "colour"
+  },
+  {
+   "image_id": 39769,
+   "seed": 39769,
+   "prompt": "A couple of cats laying on top of a pink blanket.",
+   "type": "colour"
+  },
+  {
+   "image_id": 209142,
+   "seed": 209142,
+   "prompt": "a bowl of peas, broccoli and carrots with utensils",
+   "type": "several_objects"
+  },
+  {
+   "image_id": 453302,
+   "seed": 453302,
+   "prompt": "a kitchen with a refrigerator a microwave and a toaster",
+   "type": "several_objects"
+  },
+  {
+   "image_id": 513688,
+   "seed": 513688,
+   "prompt": "a desk with a laptop with a mouse and phone",
+   "type": "several_objects"
+  },
+  {
+   "image_id": 27972,
+   "seed": 27972,
+   "prompt": "A man in a red shirt rides a yellow surfboard on light blue water.",
+   "type": "attribute_binding"
+  },
+  {
+   "image_id": 157138,
+   "seed": 157138,
+   "prompt": "The remains of a piece of white cake sits on a red plate.",
+   "type": "attribute_binding"
+  },
+  {
+   "image_id": 163257,
+   "seed": 163257,
+   "prompt": "A man in a neon green shirt and black pants holding a pink umbrella.",
+   "type": "attribute_binding"
+  }
+ ],
+ "sweep": [
+  {
+   "image_id": 1675,
+   "seed": 1675,
+   "prompt": "A black fluffy cat sitting on top of a computer keyboard."
+  },
+  {
+   "image_id": 10764,
+   "seed": 10764,
+   "prompt": "A catcher in white uniform during a baseball game."
+  },
+  {
+   "image_id": 17899,
+   "seed": 17899,
+   "prompt": "Woman working with large assortment of baked goods at kitchen table."
+  },
+  {
+   "image_id": 44877,
+   "seed": 44877,
+   "prompt": "A girl sitting in a wheelchair is playing tennis."
+  },
+  {
+   "image_id": 57150,
+   "seed": 57150,
+   "prompt": "Two girls with a large white teddy bear."
+  },
+  {
+   "image_id": 70158,
+   "seed": 70158,
+   "prompt": "Three zebras walk along close to each other."
+  },
+  {
+   "image_id": 118594,
+   "seed": 118594,
+   "prompt": "A Texas longhorn bull eating grass by a barbed wire fence"
+  },
+  {
+   "image_id": 134882,
+   "seed": 134882,
+   "prompt": "A cat sleeps on a bed with a plaid bedspread in front of a bookshelf."
+  },
+  {
+   "image_id": 161781,
+   "seed": 161781,
+   "prompt": "A woman is skiing down a hill with safety netting."
+  },
+  {
+   "image_id": 166918,
+   "seed": 166918,
+   "prompt": "A group of people sitting at a dining table."
+  },
+  {
+   "image_id": 197870,
+   "seed": 197870,
+   "prompt": "a close up of a chicken under a bench near a field"
+  },
+  {
+   "image_id": 203294,
+   "seed": 203294,
+   "prompt": "A large bus parked in a parking lot next to a group of women."
+  },
+  {
+   "image_id": 206411,
+   "seed": 206411,
+   "prompt": "A person spraying water into a toilet bowl in a tiled room."
+  },
+  {
+   "image_id": 220584,
+   "seed": 220584,
+   "prompt": "A surfer loses his balance at the end of a ride"
+  },
+  {
+   "image_id": 222863,
+   "seed": 222863,
+   "prompt": "A large cow with horns by some bushes."
+  },
+  {
+   "image_id": 223738,
+   "seed": 223738,
+   "prompt": "A baseball player hit the ball during a game."
+  },
+  {
+   "image_id": 234660,
+   "seed": 234660,
+   "prompt": "Two white passenger trains are parked on the tracks, side by side."
+  },
+  {
+   "image_id": 277005,
+   "seed": 277005,
+   "prompt": "A man crossing the street in front of a bus stop."
+  },
+  {
+   "image_id": 286908,
+   "seed": 286908,
+   "prompt": "A bunch of images of some tasty looking food."
+  },
+  {
+   "image_id": 304984,
+   "seed": 304984,
+   "prompt": "A toasted sandwich with sliced fruit and a fork."
+  },
+  {
+   "image_id": 309391,
+   "seed": 309391,
+   "prompt": "A view of street with a bus parked on the side."
+  },
+  {
+   "image_id": 311950,
+   "seed": 311950,
+   "prompt": "The hotdog is drizzled with yellow mustard and ketchup"
+  },
+  {
+   "image_id": 320743,
+   "seed": 320743,
+   "prompt": "A group of elephants being ridden by people wearing blue"
+  },
+  {
+   "image_id": 323799,
+   "seed": 323799,
+   "prompt": "A group holding frisbees pose for a picture."
+  },
+  {
+   "image_id": 340451,
+   "seed": 340451,
+   "prompt": "a person sitting on a bench wearing some boots and yellow jacket"
+  },
+  {
+   "image_id": 360393,
+   "seed": 360393,
+   "prompt": "A thing is in the outline and it shows up like something"
+  },
+  {
+   "image_id": 369757,
+   "seed": 369757,
+   "prompt": "A set of three pizzas in a display case.next to desserts."
+  },
+  {
+   "image_id": 376284,
+   "seed": 376284,
+   "prompt": "A fire hydrant and some cars on a street."
+  },
+  {
+   "image_id": 383443,
+   "seed": 383443,
+   "prompt": "Deep bathtub displayed in area of large tiled bathroom."
+  },
+  {
+   "image_id": 386912,
+   "seed": 386912,
+   "prompt": "a woman is sitting in front of a desk"
+  },
+  {
+   "image_id": 402720,
+   "seed": 402720,
+   "prompt": "A trio of men drinking wine at a restaurant table"
+  },
+  {
+   "image_id": 404839,
+   "seed": 404839,
+   "prompt": "Two people playing with an interactive gaming unit."
+  },
+  {
+   "image_id": 435205,
+   "seed": 435205,
+   "prompt": "A person holding a teddy bear as she writes on her belly."
+  },
+  {
+   "image_id": 455981,
+   "seed": 455981,
+   "prompt": "A white toilet bowl with the lid up and seat down."
+  },
+  {
+   "image_id": 477118,
+   "seed": 477118,
+   "prompt": "A street pole with multiple signs next to a building."
+  },
+  {
+   "image_id": 479448,
+   "seed": 479448,
+   "prompt": "A plate of waffles with bananas and strawberries on top."
+  },
+  {
+   "image_id": 482319,
+   "seed": 482319,
+   "prompt": "a man and woman play with a small child"
+  },
+  {
+   "image_id": 483531,
+   "seed": 483531,
+   "prompt": "Two white twin beds pushed together in a bedroom."
+  },
+  {
+   "image_id": 508586,
+   "seed": 508586,
+   "prompt": "Herd of zebra grazing on dried grasses in open field."
+  },
+  {
+   "image_id": 526197,
+   "seed": 526197,
+   "prompt": "a table with dessert items sitting with displays posted up behind them"
+  },
+  {
+   "image_id": 547886,
+   "seed": 547886,
+   "prompt": "The men are riding their horses down the beach."
+  },
+  {
+   "image_id": 553788,
+   "seed": 553788,
+   "prompt": "A person laying on a bed in front of a laptop."
+  },
+  {
+   "image_id": 555972,
+   "seed": 555972,
+   "prompt": "There are purple flowers in a wooden vase."
+  },
+  {
+   "image_id": 562818,
+   "seed": 562818,
+   "prompt": "Number of skiers coming down the mountain on a glorious day"
+  },
+  {
+   "image_id": 566524,
+   "seed": 566524,
+   "prompt": "two people waking past a black and yellow train car"
+  },
+  {
+   "image_id": 570471,
+   "seed": 570471,
+   "prompt": "A man is cutting into a cake as someone hugs him."
+  },
+  {
+   "image_id": 572462,
+   "seed": 572462,
+   "prompt": "An outside view of a subway car and an inside view of people standing in a subway car"
+  },
+  {
+   "image_id": 575081,
+   "seed": 575081,
+   "prompt": "A boy holding a game controller and playing a video game."
+  },
+  {
+   "image_id": 575815,
+   "seed": 575815,
+   "prompt": "a pepperoni pizza laying on a white piece of parchment paper"
+  },
+  {
+   "image_id": 577959,
+   "seed": 577959,
+   "prompt": "A person flying a kite on wet sand."
+  }
+ ],
+ "sensitivity": [
+  {
+   "image_id": 885,
+   "seed": 885,
+   "prompt": "Someone playing in a tennis tournament with a crowd looking on."
+  },
+  {
+   "image_id": 4395,
+   "seed": 4395,
+   "prompt": "A man in a suit poses for the camera."
+  },
+  {
+   "image_id": 6213,
+   "seed": 6213,
+   "prompt": "Nice and neat clean bathroom with shower in the corner."
+  },
+  {
+   "image_id": 7977,
+   "seed": 7977,
+   "prompt": "A boy is doing a trick on his skateboard."
+  },
+  {
+   "image_id": 8844,
+   "seed": 8844,
+   "prompt": "A woman smiling as she walks toward bunches of bananas."
+  },
+  {
+   "image_id": 10092,
+   "seed": 10092,
+   "prompt": "Bed covered in mosquito netting in a bedroom with windows on three walls."
+  },
+  {
+   "image_id": 10363,
+   "seed": 10363,
+   "prompt": "A cat sitting on the hood of a parked black car in a garage."
+  },
+  {
+   "image_id": 10995,
+   "seed": 10995,
+   "prompt": "A bed is very close to a window with dark curtains."
+  },
+  {
+   "image_id": 17031,
+   "seed": 17031,
+   "prompt": "A giraffe is coming up close to people"
+  },
+  {
+   "image_id": 22396,
+   "seed": 22396,
+   "prompt": "a jumbo jet flies through the sky with the moon peeking out"
+  },
+  {
+   "image_id": 23230,
+   "seed": 23230,
+   "prompt": "A gaggle of geese swim in a body of water."
+  },
+  {
+   "image_id": 23781,
+   "seed": 23781,
+   "prompt": "An assortment of fruits and vegetable all set together"
+  },
+  {
+   "image_id": 27932,
+   "seed": 27932,
+   "prompt": "A catchers mitt sitting inside of a blue baseball hat."
+  },
+  {
+   "image_id": 32285,
+   "seed": 32285,
+   "prompt": "A small bathroom with a closet off to the side"
+  },
+  {
+   "image_id": 34139,
+   "seed": 34139,
+   "prompt": "a huge suitcase with a bunch of stickers on it"
+  },
+  {
+   "image_id": 35963,
+   "seed": 35963,
+   "prompt": "A cross with teddy bears tied to it."
+  },
+  {
+   "image_id": 38070,
+   "seed": 38070,
+   "prompt": "A white toilet sitting next to a trash can in a restroom."
+  },
+  {
+   "image_id": 42070,
+   "seed": 42070,
+   "prompt": "a city bus parked on the side of the road"
+  },
+  {
+   "image_id": 43816,
+   "seed": 43816,
+   "prompt": "A baseball player at the plate hitting a baseball."
+  },
+  {
+   "image_id": 47121,
+   "seed": 47121,
+   "prompt": "a cat drinking water from a sink bowl"
+  },
+  {
+   "image_id": 48555,
+   "seed": 48555,
+   "prompt": "The horses are racing each other along the beach."
+  },
+  {
+   "image_id": 51712,
+   "seed": 51712,
+   "prompt": "a man in a big jacket skiing down a snowy slope"
+  },
+  {
+   "image_id": 52507,
+   "seed": 52507,
+   "prompt": "Surfer in board shorts walking in to the ocean"
+  },
+  {
+   "image_id": 52996,
+   "seed": 52996,
+   "prompt": "A group of people standing in a kitchen."
+  },
+  {
+   "image_id": 53994,
+   "seed": 53994,
+   "prompt": "A parking meter is on a sidewalk next to some green bushes."
+  },
+  {
+   "image_id": 56127,
+   "seed": 56127,
+   "prompt": "A room with a fire extinguisher, mugs hanging from a shelf and several lights."
+  },
+  {
+   "image_id": 58384,
+   "seed": 58384,
+   "prompt": "Sepia photograph of three elephants in a pen."
+  },
+  {
+   "image_id": 60090,
+   "seed": 60090,
+   "prompt": "A yellow commuter train parked at a train station."
+  },
+  {
+   "image_id": 64462,
+   "seed": 64462,
+   "prompt": "A female skier stops and poses for a picture"
+  },
+  {
+   "image_id": 69213,
+   "seed": 69213,
+   "prompt": "Two men in blazers and fedoras with a moped in the background."
+  },
+  {
+   "image_id": 70048,
+   "seed": 70048,
+   "prompt": "a table that has some food on top of it"
+  },
+  {
+   "image_id": 78426,
+   "seed": 78426,
+   "prompt": "A gray cat on a table with a pen and phone handset"
+  },
+  {
+   "image_id": 78959,
+   "seed": 78959,
+   "prompt": "A drooping pink and white flower with green leaves."
+  },
+  {
+   "image_id": 79588,
+   "seed": 79588,
+   "prompt": "An old stone and brick building three stories high."
+  },
+  {
+   "image_id": 79969,
+   "seed": 79969,
+   "prompt": "A tennis player jumps and stretches to return the ball."
+  },
+  {
+   "image_id": 87470,
+   "seed": 87470,
+   "prompt": "a big heard of cows walking down a road in a row with green tags on their ears"
+  },
+  {
+   "image_id": 95707,
+   "seed": 95707,
+   "prompt": "A piece of cake that is sitting on foil."
+  },
+  {
+   "image_id": 96825,
+   "seed": 96825,
+   "prompt": "a person on skis riding down a snowy slope"
+  },
+  {
+   "image_id": 98018,
+   "seed": 98018,
+   "prompt": "a two burner stove a door a window and a table"
+  },
+  {
+   "image_id": 101022,
+   "seed": 101022,
+   "prompt": "A sign posted in the mountains with snow on the ground."
+  },
+  {
+   "image_id": 102805,
+   "seed": 102805,
+   "prompt": "A man wearing a hat and holding an object in his hand."
+  },
+  {
+   "image_id": 111086,
+   "seed": 111086,
+   "prompt": "Several cars lined up to be loaded onto a boat."
+  },
+  {
+   "image_id": 114049,
+   "seed": 114049,
+   "prompt": "A group of people sitting and standing on top of a train."
+  },
+  {
+   "image_id": 121586,
+   "seed": 121586,
+   "prompt": "A small TV is affixed to the wall with shelves below it."
+  },
+  {
+   "image_id": 122962,
+   "seed": 122962,
+   "prompt": "A group of children sitting at a long table eating pizza."
+  },
+  {
+   "image_id": 124636,
+   "seed": 124636,
+   "prompt": "One cow standing and one laying down within a fence."
+  },
+  {
+   "image_id": 126110,
+   "seed": 126110,
+   "prompt": "Dog sitting inside the cab of a yellow truck."
+  },
+  {
+   "image_id": 127530,
+   "seed": 127530,
+   "prompt": "Male professional tennis player swinging at a tennis ball."
+  },
+  {
+   "image_id": 129945,
+   "seed": 129945,
+   "prompt": "The batter is going to hit the ball in the baseball game."
+  },
+  {
+   "image_id": 133244,
+   "seed": 133244,
+   "prompt": "A man taking a swing at  a tennis ball"
+  },
+  {
+   "image_id": 138115,
+   "seed": 138115,
+   "prompt": "An old man making duck lips while holding an orange."
+  },
+  {
+   "image_id": 138954,
+   "seed": 138954,
+   "prompt": "A plate of apples, cucumbers, tuna and peas sitting on a table."
+  },
+  {
+   "image_id": 140270,
+   "seed": 140270,
+   "prompt": "A person riding on the back of a horse walking across a field."
+  },
+  {
+   "image_id": 144300,
+   "seed": 144300,
+   "prompt": "a motorcycle with a boot on the back wheel"
+  },
+  {
+   "image_id": 147518,
+   "seed": 147518,
+   "prompt": "Small residential bath room decorated in wood tones"
+  },
+  {
+   "image_id": 152686,
+   "seed": 152686,
+   "prompt": "Tennis player serving  a tennis ball on a clay court"
+  },
+  {
+   "image_id": 153299,
+   "seed": 153299,
+   "prompt": "Two giraffes, one grown and one baby, standing next to each other"
+  },
+  {
+   "image_id": 153343,
+   "seed": 153343,
+   "prompt": "two teddy bears that are large sitting in a small garden"
+  },
+  {
+   "image_id": 155179,
+   "seed": 155179,
+   "prompt": "an upclose photo of a cake with chocolate pieces"
+  },
+  {
+   "image_id": 159311,
+   "seed": 159311,
+   "prompt": "Two zebra stand near bushes and tall grass."
+  },
+  {
+   "image_id": 161128,
+   "seed": 161128,
+   "prompt": "A street sign is a circle with a cross through it."
+  },
+  {
+   "image_id": 176901,
+   "seed": 176901,
+   "prompt": "Three people are skiing on the snowy mountain."
+  },
+  {
+   "image_id": 179141,
+   "seed": 179141,
+   "prompt": "A group of friends gathered around a box of pizza."
+  },
+  {
+   "image_id": 180101,
+   "seed": 180101,
+   "prompt": "a young kid sits in front of a birth day cake"
+  },
+  {
+   "image_id": 183104,
+   "seed": 183104,
+   "prompt": "The heads of two giraffes sticking out of a building looking around."
+  },
+  {
+   "image_id": 196141,
+   "seed": 196141,
+   "prompt": "A young man swinging a baseball bat in front of a catcher."
+  },
+  {
+   "image_id": 201646,
+   "seed": 201646,
+   "prompt": "a man with glasses sitting on a chair with a wiimote"
+  },
+  {
+   "image_id": 203639,
+   "seed": 203639,
+   "prompt": "This girl is looking down at her shoes."
+  },
+  {
+   "image_id": 207538,
+   "seed": 207538,
+   "prompt": "A white microwave hangs above the oven under cabinets"
+  },
+  {
+   "image_id": 212895,
+   "seed": 212895,
+   "prompt": "a single giraffe standing in the middle of a field"
+  },
+  {
+   "image_id": 216419,
+   "seed": 216419,
+   "prompt": "The green clock shows the time to passersby."
+  },
+  {
+   "image_id": 217753,
+   "seed": 217753,
+   "prompt": "A bunch of fruits and vegetables for sale on display"
+  },
+  {
+   "image_id": 218997,
+   "seed": 218997,
+   "prompt": "A group of baseball players standing next to a kid on a field."
+  },
+  {
+   "image_id": 221017,
+   "seed": 221017,
+   "prompt": "A rooster walking on a beach near the ocean."
+  },
+  {
+   "image_id": 222455,
+   "seed": 222455,
+   "prompt": "a vending machine that has some food in it"
+  },
+  {
+   "image_id": 229216,
+   "seed": 229216,
+   "prompt": "Two women sitting on ledge looking at a cellphone."
+  },
+  {
+   "image_id": 230362,
+   "seed": 230362,
+   "prompt": "Several sailboats are docked at a lake under cloudy skies."
+  },
+  {
+   "image_id": 231237,
+   "seed": 231237,
+   "prompt": "A bunch of small red flowers in a barnacle encrusted clay vase"
+  },
+  {
+   "image_id": 232692,
+   "seed": 232692,
+   "prompt": "This colorfully dressed man is wakeboarding on the river"
+  },
+  {
+   "image_id": 236166,
+   "seed": 236166,
+   "prompt": "A man holding a dog wearing a costume in his arms."
+  },
+  {
+   "image_id": 237316,
+   "seed": 237316,
+   "prompt": "A bathroom that has a window by the toilet and sink."
+  },
+  {
+   "image_id": 239857,
+   "seed": 239857,
+   "prompt": "A man holding a neon frisbee in his right hand."
+  },
+  {
+   "image_id": 242287,
+   "seed": 242287,
+   "prompt": "a bike leaning on a door of a building"
+  },
+  {
+   "image_id": 242411,
+   "seed": 242411,
+   "prompt": "A clock tower on top of a store building in a busy city."
+  },
+  {
+   "image_id": 245102,
+   "seed": 245102,
+   "prompt": "The entrance and exit to a snowy parking garage."
+  },
+  {
+   "image_id": 245513,
+   "seed": 245513,
+   "prompt": "A giraffe and bird in a grassy area with a fence."
+  },
+  {
+   "image_id": 250205,
+   "seed": 250205,
+   "prompt": "Two seagulls standing on a rock looking out over the beach."
+  },
+  {
+   "image_id": 254516,
+   "seed": 254516,
+   "prompt": "A baseball player practicing his swing at a game."
+  },
+  {
+   "image_id": 254814,
+   "seed": 254814,
+   "prompt": "A crowded city street filled with motorcycle and car traffic."
+  },
+  {
+   "image_id": 256192,
+   "seed": 256192,
+   "prompt": "A yellow BMW touring motorcycle parked in the street as people look on from behind a steel rail on the sidewalk."
+  },
+  {
+   "image_id": 256916,
+   "seed": 256916,
+   "prompt": "Pizzas are sitting on trays on a table."
+  },
+  {
+   "image_id": 258793,
+   "seed": 258793,
+   "prompt": "The sun is hitting the corner of one of the buildings."
+  },
+  {
+   "image_id": 263463,
+   "seed": 263463,
+   "prompt": "A dog looks out of the window as the car driver goes past a historic town."
+  },
+  {
+   "image_id": 266409,
+   "seed": 266409,
+   "prompt": "The person is standing in the deep snow. The trees are covered with snow."
+  },
+  {
+   "image_id": 273493,
+   "seed": 273493,
+   "prompt": "Two men playing a game of tennis on a court."
+  },
+  {
+   "image_id": 274272,
+   "seed": 274272,
+   "prompt": "A bus traveling on a road next to cars with building in background."
+  },
+  {
+   "image_id": 275392,
+   "seed": 275392,
+   "prompt": "Woman sitting ontop of a large brown and white horse."
+  },
+  {
+   "image_id": 275727,
+   "seed": 275727,
+   "prompt": "A train engine carrying carts down a track into a station."
+  },
+  {
+   "image_id": 282046,
+   "seed": 282046,
+   "prompt": "An empty beach with a blue bench on it."
+  },
+  {
+   "image_id": 284279,
+   "seed": 284279,
+   "prompt": "A small bird contemplates how to get some seeds."
+  },
+  {
+   "image_id": 284445,
+   "seed": 284445,
+   "prompt": "A very crowded sidewalk with a crooked light pole."
+  },
+  {
+   "image_id": 288391,
+   "seed": 288391,
+   "prompt": "An old cell phone mounted on a wall above an awning."
+  },
+  {
+   "image_id": 292488,
+   "seed": 292488,
+   "prompt": "A woman in a jacket with a hood looking at a cell phone ."
+  },
+  {
+   "image_id": 292997,
+   "seed": 292997,
+   "prompt": "A snowy ladnscape with a car crashed into a pole"
+  },
+  {
+   "image_id": 297084,
+   "seed": 297084,
+   "prompt": "A woman in white sweater eating food from plate."
+  },
+  {
+   "image_id": 299609,
+   "seed": 299609,
+   "prompt": "A horse is grazing in a grassy field with a view of mountains."
+  },
+  {
+   "image_id": 304404,
+   "seed": 304404,
+   "prompt": "An organized baseball match between two teams with the batter swinging"
+  },
+  {
+   "image_id": 307658,
+   "seed": 307658,
+   "prompt": "a brown white and black bear and some trees"
+  },
+  {
+   "image_id": 312192,
+   "seed": 312192,
+   "prompt": "A pizza with lots of greens and meat is sitting on the table."
+  },
+  {
+   "image_id": 312421,
+   "seed": 312421,
+   "prompt": "A briefcase with decorated with stickers placed on a table."
+  },
+  {
+   "image_id": 314914,
+   "seed": 314914,
+   "prompt": "A group of signs on a pole on a city street."
+  },
+  {
+   "image_id": 321887,
+   "seed": 321887,
+   "prompt": "a close up of a fluffy sheep's face"
+  },
+  {
+   "image_id": 322968,
+   "seed": 322968,
+   "prompt": "A clock is situated atop a colorful tower."
+  },
+  {
+   "image_id": 327617,
+   "seed": 327617,
+   "prompt": "An older photo of a woman on a tennis court posing with her raquet."
+  },
+  {
+   "image_id": 328030,
+   "seed": 328030,
+   "prompt": "Teddy bears do want to be ice hockey players."
+  },
+  {
+   "image_id": 334399,
+   "seed": 334399,
+   "prompt": "A man looking over an open mechanical clock."
+  },
+  {
+   "image_id": 336587,
+   "seed": 336587,
+   "prompt": "A stop sign on a broken post across the street from houses."
+  },
+  {
+   "image_id": 336658,
+   "seed": 336658,
+   "prompt": "A city road with buses and people on the sidewalk"
+  },
+  {
+   "image_id": 342367,
+   "seed": 342367,
+   "prompt": "A TV with a picture of two men wearing black hats."
+  },
+  {
+   "image_id": 343076,
+   "seed": 343076,
+   "prompt": "A fluffy cat laying on an electronic device"
+  },
+  {
+   "image_id": 345469,
+   "seed": 345469,
+   "prompt": "A bunch of shelves that are holding a variety of donuts."
+  },
+  {
+   "image_id": 348488,
+   "seed": 348488,
+   "prompt": "A decorative vase with several black horses and a rider."
+  },
+  {
+   "image_id": 351559,
+   "seed": 351559,
+   "prompt": "A traffic light with a street sign near a tall building at night."
+  },
+  {
+   "image_id": 351810,
+   "seed": 351810,
+   "prompt": "A huge pile of luggage sits by the door."
+  },
+  {
+   "image_id": 360564,
+   "seed": 360564,
+   "prompt": "The neat bathroom has green trim on the tile."
+  },
+  {
+   "image_id": 361586,
+   "seed": 361586,
+   "prompt": "Some people are checking in at the ticket counter somewhere in Asia."
+  },
+  {
+   "image_id": 375430,
+   "seed": 375430,
+   "prompt": "A stack of pancakes that are sitting on a plate."
+  },
+  {
+   "image_id": 376264,
+   "seed": 376264,
+   "prompt": "A table covered with various items that include a laptop, tea kettle and plate."
+  },
+  {
+   "image_id": 382734,
+   "seed": 382734,
+   "prompt": "a white room with not that much in it"
+  },
+  {
+   "image_id": 383842,
+   "seed": 383842,
+   "prompt": "Several professionally dressed men watching a woman holding a Wii controller"
+  },
+  {
+   "image_id": 384136,
+   "seed": 384136,
+   "prompt": "A young woman holding a hair dryer like a gun."
+  },
+  {
+   "image_id": 384661,
+   "seed": 384661,
+   "prompt": "a silver oven sits next to other appliances"
+  },
+  {
+   "image_id": 390902,
+   "seed": 390902,
+   "prompt": "A man intensely looking while holding a tennis racquet."
+  },
+  {
+   "image_id": 391375,
+   "seed": 391375,
+   "prompt": "A woman in black sits on a park bench."
+  },
+  {
+   "image_id": 394611,
+   "seed": 394611,
+   "prompt": "Two giraffes browsing on a bush under a cloudy sky."
+  },
+  {
+   "image_id": 395575,
+   "seed": 395575,
+   "prompt": "THERE IS A BENCH IN FRONT OF TE LAKE"
+  },
+  {
+   "image_id": 396205,
+   "seed": 396205,
+   "prompt": "Two brown cows on a pasture of green grass."
+  },
+  {
+   "image_id": 402346,
+   "seed": 402346,
+   "prompt": "A bowl full of tomatoes sitting next to a flower."
+  },
+  {
+   "image_id": 404601,
+   "seed": 404601,
+   "prompt": "A Cave sign is next to a restaurant and lounge."
+  },
+  {
+   "image_id": 405249,
+   "seed": 405249,
+   "prompt": "a child blows out the candles on a birthday cake."
+  },
+  {
+   "image_id": 409867,
+   "seed": 409867,
+   "prompt": "A tall clear glass window with two cats sitting at the base of it."
+  },
+  {
+   "image_id": 415990,
+   "seed": 415990,
+   "prompt": "A bunch of cows that are standing in the grass."
+  },
+  {
+   "image_id": 417876,
+   "seed": 417876,
+   "prompt": "Two giraffes in an outdoor setting eating grass."
+  },
+  {
+   "image_id": 421060,
+   "seed": 421060,
+   "prompt": "Competitive spirit during a competition in mid air"
+  },
+  {
+   "image_id": 423104,
+   "seed": 423104,
+   "prompt": "A man holding a frisbee in his hand in a field."
+  },
+  {
+   "image_id": 423123,
+   "seed": 423123,
+   "prompt": "A woman bending over and looking inside of a mini fridge."
+  },
+  {
+   "image_id": 424776,
+   "seed": 424776,
+   "prompt": "A jet fighter flying through the sky above a snow covered mountain."
+  },
+  {
+   "image_id": 426166,
+   "seed": 426166,
+   "prompt": "A bike is locked to a pole in front of a red building."
+  },
+  {
+   "image_id": 426268,
+   "seed": 426268,
+   "prompt": "Man standing in a black train with red train in front."
+  },
+  {
+   "image_id": 427500,
+   "seed": 427500,
+   "prompt": "a yellow and brown fire hydrant on the side of the road"
+  },
+  {
+   "image_id": 427649,
+   "seed": 427649,
+   "prompt": "A small white boat sits on some calm water under a snow capped mountain."
+  },
+  {
+   "image_id": 434996,
+   "seed": 434996,
+   "prompt": "a cute little kitty laying among stuffed animals"
+  },
+  {
+   "image_id": 435206,
+   "seed": 435206,
+   "prompt": "There are people standing on the shore next to a body of water."
+  },
+  {
+   "image_id": 437351,
+   "seed": 437351,
+   "prompt": "A woman in a hat sitting next to luggage."
+  },
+  {
+   "image_id": 438876,
+   "seed": 438876,
+   "prompt": "A man swinging a tennis racquet at a tennis ball."
+  },
+  {
+   "image_id": 445365,
+   "seed": 445365,
+   "prompt": "Two giraffe standing in a green grass covered field."
+  },
+  {
+   "image_id": 446005,
+   "seed": 446005,
+   "prompt": "A kitchen with dark wood cabinets and black appliances."
+  },
+  {
+   "image_id": 447789,
+   "seed": 447789,
+   "prompt": "A group of street signs sitting in front of a tree."
+  },
+  {
+   "image_id": 451879,
+   "seed": 451879,
+   "prompt": "A baseball player throws the ball to his team mate as they try to get another player out."
+  },
+  {
+   "image_id": 453001,
+   "seed": 453001,
+   "prompt": "a girl watching another girl trip while pulling her suitcase"
+  },
+  {
+   "image_id": 457559,
+   "seed": 457559,
+   "prompt": "A group of young men playing a game of soccer."
+  },
+  {
+   "image_id": 459396,
+   "seed": 459396,
+   "prompt": "Cow eating grass while a bull watches nearby"
+  },
+  {
+   "image_id": 461405,
+   "seed": 461405,
+   "prompt": "A herd of sheep walking across a lush green field."
+  },
+  {
+   "image_id": 462756,
+   "seed": 462756,
+   "prompt": "A motorcycle is parked on a dirt road in front of an old farm truck selling produce."
+  },
+  {
+   "image_id": 463849,
+   "seed": 463849,
+   "prompt": "a canal with lots of boats and buildings on either side"
+  },
+  {
+   "image_id": 464872,
+   "seed": 464872,
+   "prompt": "Two zebra run through tall grass near a wooded area."
+  },
+  {
+   "image_id": 468577,
+   "seed": 468577,
+   "prompt": "Child playing and relaxing within a crib of white walls"
+  },
+  {
+   "image_id": 468632,
+   "seed": 468632,
+   "prompt": "A group of men that are on a field playing frisbee."
+  },
+  {
+   "image_id": 472030,
+   "seed": 472030,
+   "prompt": "A park bench with a backpack on it in a forest of trees."
+  },
+  {
+   "image_id": 472375,
+   "seed": 472375,
+   "prompt": "A dog in a helmet sitting next to a motorcycle."
+  },
+  {
+   "image_id": 474344,
+   "seed": 474344,
+   "prompt": "A man is at bat ready is playing baseball while a woman watches."
+  },
+  {
+   "image_id": 474786,
+   "seed": 474786,
+   "prompt": "A large mirror reflecting a bathroom sing counter."
+  },
+  {
+   "image_id": 475484,
+   "seed": 475484,
+   "prompt": "Something that looks like a parking meter painted yellow on a sidewalk."
+  },
+  {
+   "image_id": 478420,
+   "seed": 478420,
+   "prompt": "Two ladies, one making a phone call while the other carrying a baby."
+  },
+  {
+   "image_id": 478862,
+   "seed": 478862,
+   "prompt": "A large propeller airplane parked on an airport tarmac."
+  },
+  {
+   "image_id": 479126,
+   "seed": 479126,
+   "prompt": "Two girls are smoking cigarettes while one is playing on the laptop."
+  },
+  {
+   "image_id": 488270,
+   "seed": 488270,
+   "prompt": "An airplane with wheels wheels barely off ground tilted slightly upward from the pavement to the blue sky."
+  },
+  {
+   "image_id": 491464,
+   "seed": 491464,
+   "prompt": "Kid poses for a picture in a baseball uniform holding a bat"
+  },
+  {
+   "image_id": 496571,
+   "seed": 496571,
+   "prompt": "People eating meal consisting of eggs, lettuce, tomatoes, nuts, and a leafy food wrapped in a tortilla."
+  },
+  {
+   "image_id": 505789,
+   "seed": 505789,
+   "prompt": "Two children standing near wrought iron fence near brick building."
+  },
+  {
+   "image_id": 507797,
+   "seed": 507797,
+   "prompt": "Elderly women debark a bus at a station."
+  },
+  {
+   "image_id": 509258,
+   "seed": 509258,
+   "prompt": "Some street signs point directions to various places"
+  },
+  {
+   "image_id": 514586,
+   "seed": 514586,
+   "prompt": "A young boy wearing his baseball uniform with his bat in his hands"
+  },
+  {
+   "image_id": 514979,
+   "seed": 514979,
+   "prompt": "a small elephant is standing by a large one"
+  },
+  {
+   "image_id": 521719,
+   "seed": 521719,
+   "prompt": "A porch with several wind catchers hung from hooks."
+  },
+  {
+   "image_id": 523957,
+   "seed": 523957,
+   "prompt": "Man on long board skating down steep road"
+  },
+  {
+   "image_id": 529528,
+   "seed": 529528,
+   "prompt": "A bowl of mash potatoes with a mixer in it."
+  },
+  {
+   "image_id": 530061,
+   "seed": 530061,
+   "prompt": "A child sitting down in front of a bowl."
+  },
+  {
+   "image_id": 531135,
+   "seed": 531135,
+   "prompt": "Looking through the safety net, baseball player getting ready to hit the ball."
+  },
+  {
+   "image_id": 538236,
+   "seed": 538236,
+   "prompt": "A pile of a pigs in a blanket."
+  },
+  {
+   "image_id": 546964,
+   "seed": 546964,
+   "prompt": "A sitting room with old furniture roped off to the public."
+  },
+  {
+   "image_id": 554156,
+   "seed": 554156,
+   "prompt": "A man on a court with a tennis racket."
+  },
+  {
+   "image_id": 556498,
+   "seed": 556498,
+   "prompt": "a couple of signs are hanging on a black pole"
+  },
+  {
+   "image_id": 565597,
+   "seed": 565597,
+   "prompt": "One of the slices of pizza on the dish is turned upside down."
+  },
+  {
+   "image_id": 569700,
+   "seed": 569700,
+   "prompt": "a green vase with some flowers and greenery"
+  },
+  {
+   "image_id": 571598,
+   "seed": 571598,
+   "prompt": "three men smiling holding a wii controller in their hands"
+  },
+  {
+   "image_id": 572388,
+   "seed": 572388,
+   "prompt": "A toy smiley face in the middle of a doughnut."
+  },
+  {
+   "image_id": 576031,
+   "seed": 576031,
+   "prompt": "a person riding skis on a snowy slope"
+  },
+  {
+   "image_id": 576654,
+   "seed": 576654,
+   "prompt": "Man standing beneath large sail on beach with man controlling from distance."
+  },
+  {
+   "image_id": 578489,
+   "seed": 578489,
+   "prompt": "Several children watch while a girl in a pink sweatshirt plays with a Wii remote while another person with a little girl on their lap snuggle in a chair in the background."
+  }
+ ]
+}
