@@ -9,6 +9,7 @@ safetensors==0.8.0
 numpy==2.5.4
 pillow==13.0.0
 matplotlib==3.11.2
+pandas==3.1.2
 torchmetrics[image]==1.9.0
 torch-fidelity==0.4.0
 ipykernel==7.4.0

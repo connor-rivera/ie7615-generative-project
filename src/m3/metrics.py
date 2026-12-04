@@ -6,8 +6,9 @@ scores are computed once per image and cached, so subsets (the 200-caption sensi
 bootstraps and paired comparisons cost almost nothing.
 
   FID  torch-fidelity's Inception-v3 (inception-v3-compat, 2048-d pool features), Frechet
-       distance to the 1,000 real held-out photos (512 center crop). Error bar: bootstrap over
-       the generated images (real statistics fixed). Biased high at small n, so values at n=200
+       distance to the 1,000 real held-out photos (512 center crop). Error bar: bootstrap std
+       over the generated images (real statistics fixed); fid_paired_diff() compares two models
+       on the same captions. Biased high at small n, so values at n=200
        are only comparable with other n=200 values.
   KID  same features, polynomial-kernel MMD^2, mean +- std over random subsets (torch-fidelity
        convention; subset size = min(500, n)). Unbiased, so it is the main fidelity number for
@@ -85,17 +86,44 @@ def fid(pool_gen, pool_real):
                                     )["frechet_inception_distance"]
 
 
+def _fid_stats(pool):
+    from torch_fidelity.metric_fid import fid_features_to_statistics
+    return fid_features_to_statistics(pool)
+
+
+def _fid_from_stats(a, b):
+    from torch_fidelity.metric_fid import fid_statistics_to_metric
+    return fid_statistics_to_metric(a, b, False)["frechet_inception_distance"]
+
+
 def fid_bootstrap(pool_gen, pool_real, n_boot=BOOT, seed=RNG_SEED):
-    """FID's spread when the generated set is resampled (real statistics fixed)."""
-    from torch_fidelity.metric_fid import fid_features_to_statistics, fid_statistics_to_metric
-    real = fid_features_to_statistics(pool_real)
+    """FID's spread (std) when the generated set is resampled with the real statistics fixed.
+
+    Only the spread is reported. A resample repeats some images, which FID reads as lost
+    diversity, so every bootstrap FID sits above the observed one (about +15 at n = 1,000):
+    percentiles of the bootstrap values are NOT a confidence interval for FID."""
+    real = _fid_stats(pool_real)
     rng = np.random.RandomState(seed)
-    vals = []
+    vals = [_fid_from_stats(_fid_stats(pool_gen[torch.from_numpy(
+        rng.randint(0, len(pool_gen), len(pool_gen)))]), real) for _ in range(n_boot)]
+    return float(np.std(vals))
+
+
+def fid_paired_diff(pool_a, pool_b, pool_real, n_boot=BOOT, seed=RNG_SEED):
+    """FID(a) - FID(b) for two generated sets made from the same captions and seeds (row i of
+    both pools is the same caption). Each bootstrap resamples the captions once and applies the
+    same indices to both sets, so the repeat bias above cancels in the difference.
+    Returns observed difference, bootstrap std and observed +- 1.96 std."""
+    real = _fid_stats(pool_real)
+    obs = _fid_from_stats(_fid_stats(pool_a), real) - _fid_from_stats(_fid_stats(pool_b), real)
+    rng = np.random.RandomState(seed)
+    diffs = []
     for _ in range(n_boot):
-        idx = torch.from_numpy(rng.randint(0, len(pool_gen), len(pool_gen)))
-        vals.append(fid_statistics_to_metric(fid_features_to_statistics(pool_gen[idx]), real,
-                                             False)["frechet_inception_distance"])
-    return float(np.std(vals)), [float(np.percentile(vals, 2.5)), float(np.percentile(vals, 97.5))]
+        idx = torch.from_numpy(rng.randint(0, len(pool_a), len(pool_a)))
+        diffs.append(_fid_from_stats(_fid_stats(pool_a[idx]), real)
+                     - _fid_from_stats(_fid_stats(pool_b[idx]), real))
+    sd = float(np.std(diffs))
+    return {"mean": float(obs), "std": sd, "ci95": [float(obs - 1.96 * sd), float(obs + 1.96 * sd)]}
 
 
 def kid(pool_gen, pool_real, subset_size=500, subsets=KID_SUBSETS):
@@ -217,7 +245,7 @@ def evaluate_folder(folder, captions_by_id, image_ids, key, fid_boot=True, with_
     if with_fid:
         out["FID"] = fid(gen["pool"], real["pool"])
         if fid_boot:
-            out["FID_std"], out["FID_ci95"] = fid_bootstrap(gen["pool"], real["pool"])
+            out["FID_std"] = fid_bootstrap(gen["pool"], real["pool"])
     out["KID_mean"], out["KID_std"], out["KID_subset_size"] = kid(gen["pool"], real["pool"])
     out["IS_mean"], out["IS_std"] = inception_score(gen["logits"])
     clip = clip_scores(gen_paths, [captions_by_id[i] for i in image_ids], key)
