@@ -1,0 +1,13 @@
+{
+ "sampler": "PNDM",
+ "steps": 20,
+ "guidance": 7.5,
+ "layer": "final",
+ "uncond": "empty",
+ "lora_scale": 1.0,
+ "why": {
+  "sampling": "results/m3/sweep/selection.json",
+  "embedding": "results/m3/sweep/embedding.json"
+ },
+ "lora": "results/m3/lora/coco_r8/final (set after Notebook 07_m3)"
+}

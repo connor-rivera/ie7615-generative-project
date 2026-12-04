@@ -1,0 +1,89 @@
+{
+ "rule": ", embedding choice (200 sensitivity captions, at the stage-1 winner), a 2 x 2 design:\n    A: final CLIP layer vs penultimate (clip_skip=1)\n    B: \"\" vs the Milestone 1-2 negative prompt on the unconditioned side of guidance\n    Rule: a variant replaces the default (final, \"\") only if its paired CLIP gain over the default\n    has a 95% CI above 0 AND its KID is no worse than the default's KID + 1 std. Among variants\n    that pass, the highest mean CLIP wins. Otherwise the default stays.",
+ "n_captions": 200,
+ "results": {
+  "default (final, \"\")": {
+   "key": "pndm_s20_g7.5_final_empty_lora0",
+   "n": 200,
+   "FID": 143.20787125460998,
+   "KID_mean": 0.0031097293376387116,
+   "KID_std": 0.0009121557108651499,
+   "KID_subset_size": 200,
+   "IS_mean": 10.59773866238906,
+   "IS_std": 1.452295195584306,
+   "CLIP_mean": 26.541958351135253,
+   "CLIP_ci95": [
+    26.06165257000923,
+    27.018869248867034
+   ],
+   "condition": "pndm_s20_g7.5_final_empty_lora0"
+  },
+  "A: penultimate layer": {
+   "key": "pndm_s20_g7.5_penultimate_empty_lora0",
+   "n": 200,
+   "FID": 134.9025675065763,
+   "KID_mean": 0.002814801740266848,
+   "KID_std": 0.0009583264155932171,
+   "KID_subset_size": 200,
+   "IS_mean": 10.678539480459762,
+   "IS_std": 1.2246349443967757,
+   "CLIP_mean": 26.01623808860779,
+   "CLIP_ci95": [
+    25.61515466618538,
+    26.430600385189056
+   ],
+   "condition": "pndm_s20_g7.5_penultimate_empty_lora0",
+   "clip_gain_vs_default": -0.5257145,
+   "clip_gain_ci95": [
+    -0.9448188875000001,
+    -0.09587770000000015
+   ],
+   "passes_rule": false
+  },
+  "B: negative prompt": {
+   "key": "pndm_s20_g7.5_final_negative_lora0",
+   "n": 200,
+   "FID": 136.4017407814572,
+   "KID_mean": 0.004436205322075199,
+   "KID_std": 0.001134800236585535,
+   "KID_subset_size": 200,
+   "IS_mean": 10.682668526656716,
+   "IS_std": 1.394651647463752,
+   "CLIP_mean": 26.625492811203003,
+   "CLIP_ci95": [
+    26.16204255580902,
+    27.08546901726723
+   ],
+   "condition": "pndm_s20_g7.5_final_negative_lora0",
+   "clip_gain_vs_default": 0.08353450000000001,
+   "clip_gain_ci95": [
+    -0.2871101499999999,
+    0.46257473749999956
+   ],
+   "passes_rule": false
+  },
+  "A+B": {
+   "key": "pndm_s20_g7.5_penultimate_negative_lora0",
+   "n": 200,
+   "FID": 135.0541939940456,
+   "KID_mean": 0.0033082315591900003,
+   "KID_std": 0.00100489245233619,
+   "KID_subset_size": 200,
+   "IS_mean": 10.29040640478144,
+   "IS_std": 1.2111039249714637,
+   "CLIP_mean": 25.81344852924347,
+   "CLIP_ci95": [
+    25.36251909291744,
+    26.28258041548729
+   ],
+   "condition": "pndm_s20_g7.5_penultimate_negative_lora0",
+   "clip_gain_vs_default": -0.728505,
+   "clip_gain_ci95": [
+    -1.224998375,
+    -0.24695924999999996
+   ],
+   "passes_rule": false
+  }
+ },
+ "chosen": "default (final, \"\")"
+}
