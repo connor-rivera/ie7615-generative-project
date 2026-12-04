@@ -1,0 +1,36 @@
+{
+ "rule": "(written down before any result was seen, 2026-12-03; same spirit as the\n    pilot's rule of 2026-11-20):\n      1. best = the highest mean CLIP score over the 50 captions;\n      2. candidates = conditions within 1% of best;\n      3. pick the LOWEST guidance among them (high guidance buys alignment with saturation and\n         lost diversity, which CLIP score does not see), then the FEWEST steps (speed for the\n         thousands of evaluation images), then the higher CLIP score.",
+ "best_clip": 26.930844383239744,
+ "best_condition": "ddim_s30_g7.5_final_empty_lora0",
+ "threshold": 26.661535939407347,
+ "candidates": [
+  "pndm_s20_g7.5_final_empty_lora0",
+  "ddim_s30_g7.5_final_empty_lora0",
+  "euler_s30_g7.5_final_empty_lora0",
+  "ddim_s20_g10_final_empty_lora0",
+  "euler_s20_g10_final_empty_lora0",
+  "pndm_s30_g15_final_empty_lora0",
+  "ddim_s20_g15_final_empty_lora0",
+  "euler_s20_g15_final_empty_lora0",
+  "euler_s30_g15_final_empty_lora0"
+ ],
+ "winner": {
+  "condition": "pndm_s20_g7.5_final_empty_lora0",
+  "sampler": "PNDM",
+  "steps": 20,
+  "guidance": 7.5,
+  "clip_mean": 26.694315795898437,
+  "clip_ci95": [
+   25.798361906051635,
+   27.537154260635376
+  ],
+  "seconds": 7.25706
+ },
+ "best_minus_winner_paired": {
+  "mean": 0.2365285873413086,
+  "ci95": [
+   -0.32700868797302246,
+   0.8181655416488643
+  ]
+ }
+}

@@ -1,0 +1,5 @@
+,CLIP,CLIP gain vs default [95% CI],KID ×1000,FID (n=200),IS,passes rule
+"default (final, """")",26.54,—,3.11 ± 0.91,143.2,10.6,—
+A: penultimate layer,26.02,"-0.53 [-0.94, -0.10]",2.81 ± 0.96,134.9,10.68,False
+B: negative prompt,26.63,"+0.08 [-0.29, +0.46]",4.44 ± 1.13,136.4,10.68,False
+A+B,25.81,"-0.73 [-1.22, -0.25]",3.31 ± 1.00,135.1,10.29,False

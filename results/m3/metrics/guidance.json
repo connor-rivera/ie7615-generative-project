@@ -1,0 +1,186 @@
+{
+ "n": 200,
+ "note": "FID at n=200 is biased high; compare only within this table. KID is the main fidelity measure here.",
+ "rows": [
+  {
+   "model": "stock",
+   "guidance": 1.0,
+   "condition": "pndm_s20_g1_final_empty_lora0",
+   "key": "pndm_s20_g1_final_empty_lora0",
+   "n": 200,
+   "FID": 178.65584258721697,
+   "KID_mean": 0.021119752065544728,
+   "KID_std": 0.0023782314211048374,
+   "KID_subset_size": 200,
+   "IS_mean": 7.7686928861532305,
+   "IS_std": 0.9836877533716472,
+   "CLIP_mean": 21.880026500000003,
+   "CLIP_ci95": [
+    21.322282762499995,
+    22.427780237500002
+   ]
+  },
+  {
+   "model": "stock",
+   "guidance": 4.0,
+   "condition": "pndm_s20_g4_final_empty_lora0",
+   "key": "pndm_s20_g4_final_empty_lora0",
+   "n": 200,
+   "FID": 137.68664534117812,
+   "KID_mean": 0.0022196262849225913,
+   "KID_std": 0.0007095056443809055,
+   "KID_subset_size": 200,
+   "IS_mean": 10.54431812733595,
+   "IS_std": 1.20303245973318,
+   "CLIP_mean": 26.3826905,
+   "CLIP_ci95": [
+    25.951094800000003,
+    26.83709295
+   ]
+  },
+  {
+   "model": "stock",
+   "guidance": 7.5,
+   "condition": "pndm_s20_g7.5_final_empty_lora0",
+   "key": "pndm_s20_g7.5_final_empty_lora0",
+   "n": 200,
+   "FID": 143.20787125460998,
+   "KID_mean": 0.0031097293376387116,
+   "KID_std": 0.0009121557108651499,
+   "KID_subset_size": 200,
+   "IS_mean": 10.59773866238906,
+   "IS_std": 1.452295195584306,
+   "CLIP_mean": 26.541956,
+   "CLIP_ci95": [
+    26.061649725,
+    27.01886665
+   ]
+  },
+  {
+   "model": "stock",
+   "guidance": 10.0,
+   "condition": "pndm_s20_g10_final_empty_lora0",
+   "key": "pndm_s20_g10_final_empty_lora0",
+   "n": 200,
+   "FID": 140.1872534987467,
+   "KID_mean": 0.0036252569433511406,
+   "KID_std": 0.0007985175353687601,
+   "KID_subset_size": 200,
+   "IS_mean": 9.967715181478054,
+   "IS_std": 1.3802109601737371,
+   "CLIP_mean": 26.958011499999998,
+   "CLIP_ci95": [
+    26.501823912499997,
+    27.419954225
+   ]
+  },
+  {
+   "model": "stock",
+   "guidance": 15.0,
+   "condition": "pndm_s20_g15_final_empty_lora0",
+   "key": "pndm_s20_g15_final_empty_lora0",
+   "n": 200,
+   "FID": 147.1141098136606,
+   "KID_mean": 0.0048914067077722835,
+   "KID_std": 0.0005305423454874868,
+   "KID_subset_size": 200,
+   "IS_mean": 9.89132869648302,
+   "IS_std": 1.1280858296991145,
+   "CLIP_mean": 26.544528500000002,
+   "CLIP_ci95": [
+    26.098411025,
+    26.975502787499998
+   ]
+  },
+  {
+   "model": "LoRA",
+   "guidance": 1.0,
+   "condition": "pndm_s20_g1_final_empty_lora1",
+   "key": "pndm_s20_g1_final_empty_lora1",
+   "n": 200,
+   "FID": 177.0959372565752,
+   "KID_mean": 0.02059768738602535,
+   "KID_std": 0.002484302232323324,
+   "KID_subset_size": 200,
+   "IS_mean": 7.873343011087565,
+   "IS_std": 1.3515992670439436,
+   "CLIP_mean": 21.6608335,
+   "CLIP_ci95": [
+    21.136016025000004,
+    22.179843012499997
+   ]
+  },
+  {
+   "model": "LoRA",
+   "guidance": 4.0,
+   "condition": "pndm_s20_g4_final_empty_lora1",
+   "key": "pndm_s20_g4_final_empty_lora1",
+   "n": 200,
+   "FID": 138.38036440548626,
+   "KID_mean": 0.0023945765770923668,
+   "KID_std": 0.000980116919164417,
+   "KID_subset_size": 200,
+   "IS_mean": 10.994617639810274,
+   "IS_std": 1.2327217134062671,
+   "CLIP_mean": 26.8724245,
+   "CLIP_ci95": [
+    26.391502175,
+    27.335405824999995
+   ]
+  },
+  {
+   "model": "LoRA",
+   "guidance": 7.5,
+   "condition": "pndm_s20_g7.5_final_empty_lora1",
+   "key": "pndm_s20_g7.5_final_empty_lora1",
+   "n": 200,
+   "FID": 141.25930800574713,
+   "KID_mean": 0.0052051991182479095,
+   "KID_std": 0.001435019119001,
+   "KID_subset_size": 200,
+   "IS_mean": 11.126225077526389,
+   "IS_std": 1.6747348444160004,
+   "CLIP_mean": 26.9484055,
+   "CLIP_ci95": [
+    26.414985587500002,
+    27.4837250875
+   ]
+  },
+  {
+   "model": "LoRA",
+   "guidance": 10.0,
+   "condition": "pndm_s20_g10_final_empty_lora1",
+   "key": "pndm_s20_g10_final_empty_lora1",
+   "n": 200,
+   "FID": 143.70124522816332,
+   "KID_mean": 0.004618420198433108,
+   "KID_std": 0.0011919029076420868,
+   "KID_subset_size": 200,
+   "IS_mean": 10.76146405591648,
+   "IS_std": 1.2203284307456639,
+   "CLIP_mean": 27.183201,
+   "CLIP_ci95": [
+    26.6549474375,
+    27.713647725
+   ]
+  },
+  {
+   "model": "LoRA",
+   "guidance": 15.0,
+   "condition": "pndm_s20_g15_final_empty_lora1",
+   "key": "pndm_s20_g15_final_empty_lora1",
+   "n": 200,
+   "FID": 146.47262287278477,
+   "KID_mean": 0.0038188469124857427,
+   "KID_std": 0.000735180316094125,
+   "KID_subset_size": 200,
+   "IS_mean": 10.310630625486827,
+   "IS_std": 1.5234903248356246,
+   "CLIP_mean": 27.128305,
+   "CLIP_ci95": [
+    26.609901187499997,
+    27.6322755625
+   ]
+  }
+ ]
+}
