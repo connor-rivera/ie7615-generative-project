@@ -243,5 +243,21 @@ Training results and LoRA checkpoints are saved persistently in Google Drive.
 - [x] Generated comparison images
 - [x] One-page observations summary prepared
 
+## From Words to Worlds · Local demo
+
+Run these commands from the repository root on Apple Silicon, using the same virtual environment as local generation.
+
+```bash
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python app.py
+```
+
+If you are setting up a fresh checkout, create the environment first with `python3.13 -m venv .venv`. Open `http://127.0.0.1:7860` or the local URL printed in the terminal if that port is in use. The first request loads the base model and final COCO LoRA. A fresh cache also requires downloading the base model from Hugging Face.
+
+To smoke-test the demo, enter `A red bicycle leaning against a yellow wall on a sunny afternoon` with seed `7615` and click **Generate Image**. Confirm that progress appears and the output shows a 512×512 image and the seed. Generate again with the same prompt and seed to check repeatability. Leave the seed blank to let the generator choose one and report it with the image.
+
+The demo uses the settings in `results/m3/final_config.json` and the adapter in `results/m3/lora/coco_r8/final/`. It uses MPS when PyTorch detects it and retains the model's safety checker. Stop the server with **Ctrl+C**.
+
 
 
